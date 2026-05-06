@@ -9,7 +9,7 @@
     ],
     "description": "Review images annotations object by object with ease",
     "docker_image": "supervisely/visualization-stats:6.73.564",
-    "instance_version": "6.4.57",
+    "instance_version": "6.15.60",
     "main_script": "src/main.py",
     "gui_template": "src/gui.html",
     "task_location": "workspace_tasks",
